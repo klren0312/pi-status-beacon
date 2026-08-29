@@ -1,0 +1,36 @@
+{
+	"name": "pi-status-beacon",
+	"version": "0.4.0",
+	"description": "agent status server: publishes live coding-agent state over WebSocket (binary e-ink frames or compact JSON status). Any WebSocket-capable client can connect - bundled renderer targets the M5Stack PaperS3 e-ink display", 
+	"keywords": [
+		"pi-package",
+		"pi",
+		"pi-extension",
+		"coding-agent",
+		"status-dashboard",
+		"e-ink",
+		"websocket",
+		"companion-device"
+	],
+	"type": "module",
+	"license": "MIT",
+	"pi": {
+		"extensions": ["./index.ts"]
+	},
+	"scripts": {
+		"preview": "node src/preview.ts",
+		"test": "node src/board-sim.ts"
+	},
+	"dependencies": {
+		"@napi-rs/canvas": "^0.1.0",
+		"ws": "^8.18.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@types/node": "^24.0.0",
+		"@types/ws": "^8.5.0"
+	}
+}
