@@ -2,7 +2,7 @@
 
 pi coding agent 的状态服务扩展:采集 pi 会话的实时状态(模型、工具调用、tokens、费用、context 用量等),在 PC 端渲染成 960×540 的 16 级灰度仪表盘,并通过 WebSocket 对外发布。
 
-**任何能连 WebSocket 的项目都能接入获取状态**——手机 App、桌面小工具、网页或其他设备固件,只要能开一个 WS 连接即可订阅。官方配套的墨水屏固件在独立仓库:[papers3-monitor-firmware](../firmware)(硬件侧)。
+**任何能连 WebSocket 的项目都能接入获取状态**——手机 App、桌面小工具、网页或其他设备固件,只要能开一个 WS 连接即可订阅。官方配套的墨水屏固件在独立仓库:[pi-status-beacon-papers3](../firmware)(硬件侧)。
 
 本仓库只包含 PC/pi 侧插件,不依赖硬件——没有显示设备也能运行,通过 `/health`、`preview.png` 或任意 WS 客户端消费状态。
 
